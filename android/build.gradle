@@ -6,6 +6,7 @@ buildscript {
   repositories {
     google()
     mavenCentral()
+    maven { url 'https://repo1.maven.org/maven2/' }
   }
 
   dependencies {
@@ -77,5 +78,8 @@ def kotlin_version = getExtOrDefault("kotlinVersion")
 dependencies {
   implementation "com.facebook.react:react-android"
   implementation "org.jetbrains.kotlin:kotlin-stdlib:$kotlin_version"
+  implementation "com.lydaas.qtsdk:qt-px-common:1.8.3.PX"
+  implementation project(':expo-modules-core')
+
 }
 

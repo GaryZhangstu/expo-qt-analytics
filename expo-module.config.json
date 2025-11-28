@@ -1,0 +1,8 @@
+{
+  "ios": {
+    "modules": ["ExpoQtAnalyticsExpoModule"]
+  },
+  "android": {
+    "modules": ["com.expoqtanalytics.ExpoQtAnalyticsExpoModule"]
+  }
+}
